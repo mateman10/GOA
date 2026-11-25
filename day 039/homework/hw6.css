@@ -1,0 +1,27 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 750px;
+    width: 750px;
+    gap: 50px;
+    flex-wrap: wrap;
+    flex-direction: row-reverse;
+
+}
+
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    
+}
+
