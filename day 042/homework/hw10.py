@@ -5,25 +5,27 @@
 # თამაშს დაამატეთ ახალი მონაცემი. საბოლოოდ გამოიტანეთ განახლებული სია.
 
 
-games = {
-    "game1": ["cs2", "free", "2M avrg", "ragebait russians"],
-    "game2": ["rdr2", "20$", "500K", "peak"],
-    "game3": ["gta6", "80$", "50M+", "another peak"]
-}
+games = [
+    ["cs2", "free", "2M avrg", "ragebait russians"],
+    ["rdr2", "20$", "500K", "peak"],
+    ["gta6", "80$", "50M+", "another peak"]
+]
 
-for i, j in games.items():
-    print(i, j)
+for game in games:
+    for data in games:
+        print(data)
+    print("---------------------------------")
+
+for i in range(len(games)):
+    if i == 0:
+        games[i].append("raghac")
+    elif i == 1:
+        games[i][1] = "30$"
+    elif i == 2:
+        games[i][2] = "40M+"
+
+for game in games:
+    print(game)
 
 
-print("---------------------------------")
-del games["game2"][1]
 
-games["game2"].append("25$")
-
-del games["game3"][2]
-
-games["game3"].append("100M+")
-
-games["game1"].append("currently ragebaited russians: 401")
-
-print(games)

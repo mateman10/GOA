@@ -1,0 +1,25 @@
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+.box {
+    background-color: blue;
+}
+
+.box1 {
+    background-color: aqua;
+    grid-column: span 2;
+}
+
+.box4 {
+    grid-column: span 2;
+    background-color: aqua;
+}
+
+.box7 {
+    grid-column: span 2;
+    background-color: aqua;
+}

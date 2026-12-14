@@ -1,0 +1,68 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+}
+
+.box {
+    height: 100px;
+    width: 100px;
+}
+
+.box1 {
+    background-color: aqua;
+}
+
+.box2 {
+    background-color: darkblue;
+}
+
+.box3 {
+    background-color: rgb(165, 166, 235);
+}
+
+.box4 {
+    background-color: rgb(47, 110, 38);
+}
+
+.box5 {
+    background-color: rgb(65, 50, 50);
+}
+
+.box6 {
+    background-color: rgb(234, 181, 181);
+}
+
+.box7 {
+    background-color: rgb(115, 68, 255);
+}
+
+.box8 {
+    background-color: rgb(172, 109, 100);
+}
+
+.box9 {
+    background-color: black;
+    color: white;
+}
+
+.box10 {
+    background-color: rgb(204, 220, 66);
+}
+
+.box11 {
+    background-color: rgba(75, 4, 99, 0.211);
+}
+
+.box12 {
+    background-color: rgb(12, 139, 108);
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}

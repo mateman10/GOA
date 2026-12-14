@@ -3,15 +3,17 @@
 # და გამოიტანეთ ყველა გუნდის შემადგენლობა for ციკლების გამოყენებით.
 
 
-teams = {
-    "margveti": ["giorgi", "saba", "levani", "lado"],
-    "barcelona": ["yamal", "me", "levani", "saba"],
-    "psg": ["kvara", "kide kvara", "dembele", "barcola"]
-}
+teams = [
+    ["margveti", "giorgi", "saba", "levani", "lado"],
+    ["barcelona", "yamal", "me", "levani", "saba"],
+    ["psg", "kvara", "kide kvara", "dembele", "barcola"]
+]
 
-del teams["psg"][-1]
+teams[1].append("ronaldo")
 
-teams["barcelona"].append("pedri")
+teams[2].remove("kide kvara")
 
-for i, j in teams.items():
-    print(i, j)
+for team in teams:
+    print(team[0])
+    for player in team[1:]:
+        print(player)

@@ -1,0 +1,25 @@
+@media (max-width: 600px) {
+    .container {
+        flex-wrap: wrap;
+    }
+}
+
+.box {
+    height: 250px;
+    width: 250px;
+    background-color: steelblue;
+}
+
+.body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}

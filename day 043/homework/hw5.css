@@ -1,0 +1,35 @@
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr 2fr;
+    grid-template-areas: 
+    "header header"
+    "nav nav"
+    "aside main"
+    "footer footer";
+}
+
+header {
+    background-color: red;
+    grid-area: header;
+}
+
+main {
+    grid-area: main;
+    background-color: blue;
+}
+
+aside {
+    grid-area: aside;
+    background-color: rgb(42, 137, 69);
+}
+
+footer {
+    grid-area: footer;
+    background-color: rgb(142, 67, 10);
+}
+
+nav {
+    grid-area: nav;
+    background-color: rgb(150, 98, 14);
+}

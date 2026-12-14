@@ -2,30 +2,17 @@
 # თითოეულ ფილმს უნდა ჰქონდეს სახელი, გამოშვების წელი, რეიტინგი და ჟანრი. 
 # შეცვალეთ პირველი ფილმის რეიტინგი და მესამე ფილმის გამოშვების წელი. გამოიტანეთ საბოლოო სია.
 
-movies = {
-    "movie1": {
-        "name": "40 Acres",
-        "release_date": 2025,
-        "rating": "5/5 stars",
-        "Genre": "Drama"
-    },
-    "movie2": {
-        "name": "The Mosquito Bowl",
-        "release_date": 2026,
-        "rating": "69%",
-        "Genre": "Drama"
-    },
-    "movie3": {
-        "name": "Blade Runner 2099",
-        "release_date": 2026,
-        "rating": "44%",
-        "Genre": "Sci-Fi & Fantasy"
-    },
-}
+movies = [
+    ["inception", 2010, 8.8, "SCI-FI"],
+    ["interstealer", 2014, 8.9, "SCI-FI"],
+    ["harry poter", 2018, 9.5, "Fantasy"],
+    ["social network", 2011, 6.5, "Drama"]
+]
 
-movies["movie1"][2] = "4/5 stars"
+movies[0][2] = 9.0
 
-movies["movie3"][1] = 1029
+
+movies[2][1] = 2010
 
 
 print(movies)
